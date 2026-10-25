@@ -78,6 +78,7 @@ export function retrieveChunks(query: string, topK = 3): { chunk: KnowledgeChunk
     if ((rawLower.includes('51m') || rawLower.includes('coding model')) && chunk.id === 'project-coding-model-51m') score += 30
     if (rawLower.includes('deepnova') && chunk.id === 'project-deepnova-ai') score += 30
     if ((rawLower.includes('xray') || rawLower.includes('x-ray')) && chunk.id === 'project-chest-xray') score += 30
+    if ((rawLower.includes('experience') || rawLower.includes('human archive') || rawLower.includes('techsaksham') || rawLower.includes('quality analyst') || rawLower.includes('intern')) && chunk.id === 'work-experience') score += 35
 
     return { chunk, score }
   })

@@ -169,6 +169,19 @@ export const KNOWLEDGE_BASE: KnowledgeChunk[] = [
       'Rohan\'s skills ranked honestly by tier: S-Tier (Proficient / Daily): C++ & DSA, Python, Machine Learning, Deep Learning, LLM Development, Git & GitHub. A-Tier (Intermediate): Generative AI, RAG & Vector Databases, AI Agents & Tool Calling, TensorFlow & OpenCV, React & Next.js, Node.js & Express, MongoDB & PostgreSQL. B-Tier (Learning / Next): MCP & Agentic Workflows, LLM Fine-Tuning, MLOps, Cloud & AI Infrastructure.',
   },
   {
+    id: 'work-experience',
+    title: 'Professional Work Experience & Roles',
+    category: 'background',
+    tags: ['experience', 'work', 'job', 'human archive', 'quality analyst', 'techsaksham', 'ai intern', 'internship', 'yc s26', 'microsoft', 'sap', 'qa'],
+    content:
+      'Rohan has hands-on industry experience in AI/ML and quality engineering: 1) Quality Analyst at Human Archive (YC S26, June 2026 – Present), focusing on AI training, data quality assurance, and dataset validation for large-scale computer vision and machine learning models. 2) AI/ML Intern at TechSaksham (Microsoft & SAP CSR Initiative, 2024), where he engineered end-to-end ML workflows, data preprocessing, and predictive classification models using Python, Pandas, and Scikit-Learn.',
+    links: [
+      { label: 'Work Experience Section', url: '/#experience' },
+      { label: 'Résumé Page', url: '/resume' },
+      { label: 'Download PDF Résumé', url: '/resume.pdf' },
+    ],
+  },
+  {
     id: 'education-and-availability',
     title: 'Education, Location, and Role Availability',
     category: 'background',

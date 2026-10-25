@@ -86,6 +86,37 @@ export const site = {
     education: 'Engineering background with deep focus on Computer Science, Data Structures & Algorithms, Machine Learning, and Deep Learning.',
   },
 
+  experiences: [
+    {
+      role: 'Quality Analyst',
+      company: 'Human Archive',
+      badge: 'YC S26',
+      period: 'June 2026 – Present',
+      location: 'Bengaluru, India',
+      description:
+        'Focusing on AI training, data quality assurance, and dataset validation for large-scale computer vision and machine learning models.',
+      bullets: [
+        'Perform quality assurance and validation on large-scale AI datasets, ensuring high data accuracy, integrity, and consistency for model training.',
+        'Validate AI training data against strict quality benchmarks, resolve data inconsistencies, and optimize data workflows with cross-functional engineering teams.',
+      ],
+      tags: ['AI Training', 'Data QA', 'Dataset Validation', 'Data Quality', 'Computer Vision'],
+    },
+    {
+      role: 'AI / ML Intern',
+      company: 'TechSaksham',
+      badge: 'Microsoft & SAP CSR',
+      period: '2024',
+      location: 'India',
+      description:
+        'Engineered predictive classification models and end-to-end machine learning data workflows under the joint Microsoft and SAP CSR initiative.',
+      bullets: [
+        'Engineered end-to-end ML workflows covering data preprocessing, feature engineering, model training, and evaluation using Python, Pandas, NumPy, and Scikit-Learn.',
+        'Built and validated predictive classification models using feature engineering, model evaluation, and performance analysis.',
+      ],
+      tags: ['Machine Learning', 'Python', 'Scikit-Learn', 'Feature Engineering', 'Data Preprocessing'],
+    },
+  ],
+
   sideQuest: {
     title: 'Beyond the Code',
     kicker: 'Side Quest',
@@ -100,6 +131,17 @@ export const site = {
     ],
   },
 
+}
+
+export type Experience = {
+  role: string
+  company: string
+  badge?: string
+  period: string
+  location?: string
+  description: string
+  bullets: string[]
+  tags: string[]
 }
 
 export type Project = {

@@ -56,6 +56,7 @@ export function AskAssistant() {
   }
 
   const suggestions = [
+    "What is Rohan's work experience?",
     "What are Rohan's LeetCode & DSA strengths?",
     'Tell me about the 51M Coding Model',
     'What Kaggle & ML projects has Rohan built?',

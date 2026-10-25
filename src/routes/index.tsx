@@ -40,7 +40,7 @@ function Home() {
         </div>
       </nav>
       <div className="dots">
-        <a href="#origin">Origin</a><a href="#github">GitHub</a><a href="#projects">Arsenal</a>
+        <a href="#origin">Origin</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#github">GitHub</a><a href="#projects">Arsenal</a>
         <a href="#ask">Ask</a><a href="#shelf">Side quest</a><a href="#contact">Contact</a>
       </div>
 
@@ -109,9 +109,55 @@ function Home() {
         </div>
       </section>
 
+      <section id="experience">
+        <div className="wrap">
+          <Chapter n="03" title="Work Experience" />
+          <p className="sub">
+            Engineering robust machine learning pipelines, validating computer vision datasets, and solving real-world AI challenges in production.
+          </p>
+
+          <div className="exp-list">
+            {site.experiences.map((exp, idx) => (
+              <div className="exp-card" key={idx}>
+                <div className="exp-header">
+                  <div>
+                    <div className="exp-company-wrap">
+                      <h3 className="exp-role">{exp.role}</h3>
+                      <span className="exp-at">@</span>
+                      <span className="exp-company">{exp.company}</span>
+                      {exp.badge && <span className="exp-badge">{exp.badge}</span>}
+                    </div>
+                    <div className="exp-period-loc">
+                      <span className="exp-period">
+                        <span className="pulse-dot" /> {exp.period}
+                      </span>
+                      {exp.location && <span>· {exp.location}</span>}
+                    </div>
+                  </div>
+                </div>
+
+                <p className="exp-desc">{exp.description}</p>
+
+                <ul className="exp-bullets">
+                  {exp.bullets.map((b, bIdx) => (
+                    <li key={bIdx}>{b}</li>
+                  ))}
+                </ul>
+
+                <div className="chips">
+                  {exp.tags.map((t) => (
+                    <span className="chip" key={t}>{t}</span>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section id="github">
         <div className="wrap">
-          <Chapter n="03" title="Live Code Activity" />
+          <Chapter n="04" title="Live Code Activity" />
           <p className="sub">
             Real-time telemetry pulled directly from the GitHub API — tracking active repositories, open-source AI models, algorithmic problem solving, and ongoing engineering commits.
           </p>
@@ -121,7 +167,7 @@ function Home() {
 
       <section id="projects">
         <div className="wrap">
-          <Chapter n="04" title="The Arsenal" />
+          <Chapter n="05" title="The Arsenal" />
           <p className="sub">Click any card for details, or open the full case study for the problem, constraints and trade-offs.</p>
           {client ? (
             <Suspense fallback={<div className="stage" />}>
@@ -159,7 +205,7 @@ function Home() {
 
       <section id="ask">
         <div className="wrap">
-          <Chapter n="05" title={`Ask ${site.firstName}`} />
+          <Chapter n="06" title={`Ask ${site.firstName}`} />
           <p className="sub">In a hurry? Skip the scroll and ask the assistant. It only knows the resume and projects.</p>
           <AskAssistant />
         </div>
@@ -167,7 +213,7 @@ function Home() {
 
       <section id="shelf">
         <div className="wrap">
-          <Chapter n="06" title="Side Quest" />
+          <Chapter n="07" title="Side Quest" />
           <Link to="/side-quest" className="quest">
             <div className="kicker">{site.sideQuest.kicker}</div>
             <h3>{site.sideQuest.title}</h3>
@@ -179,7 +225,7 @@ function Home() {
 
       <section id="contact">
         <div className="wrap">
-          <Chapter n="07" title="Let's Build Something" />
+          <Chapter n="08" title="Let's Build Something" />
           <p className="sub">An algorithm to crack, a product to ship, or the latest thing you are into. Drop a line.</p>
           <div className="socials">
             <a className="btn" href={`https://github.com/${site.github}`} target="_blank" rel="noreferrer">GitHub</a>
