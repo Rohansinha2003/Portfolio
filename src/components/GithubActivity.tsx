@@ -213,7 +213,7 @@ export function GithubActivity() {
               <div className="meta">
                 {r.language && <span>{r.language}</span>}
                 <span>★ {r.stargazers_count}</span>
-                <span>pushed {new Date(r.pushed_at).toLocaleDateString()}</span>
+                <span>pushed {r.pushed_at ? new Date(r.pushed_at).toISOString().slice(0, 10) : ''}</span>
               </div>
             </a>
           )
