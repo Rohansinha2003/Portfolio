@@ -155,6 +155,8 @@ export type Project = {
   github?: string
   huggingface?: string
   color: string
+  /** Optional cover image in /public (e.g. '/projects/deepnova.jpg'). Without it a generated cover is shown. */
+  image?: string
   problem: string
   built: string
   tradeoffs: string

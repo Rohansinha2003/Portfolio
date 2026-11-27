@@ -183,16 +183,16 @@ export function GithubActivity() {
         <div><b>{displayUser.public_repos}</b><small>public repos</small></div>
         <div><b>{displayUser.followers}</b><small>followers</small></div>
         <div><b>{stars}</b><small>stars</small></div>
-        <div style={{ marginLeft: 'auto', alignSelf: 'center' }}>
-          <a className="btn" href={`https://github.com/${site.github}`} target="_blank" rel="noreferrer">
+        <div className="gh-head-cta">
+          <a className="pill pill-outline" href={`https://github.com/${site.github}`} target="_blank" rel="noreferrer">
             View @{site.github} on GitHub ↗
           </a>
         </div>
       </div>
       {!isLive && (
-        <p className="muted" style={{ marginBottom: 16 }}>
+        <p className="muted gh-note">
           Live API sync active · Showing top repositories from{' '}
-          <a href={`https://github.com/${site.github}`} target="_blank" rel="noreferrer" style={{ textDecoration: 'underline' }}>
+          <a href={`https://github.com/${site.github}`} target="_blank" rel="noreferrer" className="ulink">
             github.com/{site.github}
           </a>
         </p>
@@ -227,12 +227,12 @@ export function GithubActivity() {
             <span className="muted">Live contribution metrics & streaks across all repositories</span>
           </div>
           <a
-            className="btn"
+            className="pill pill-outline"
             href={`https://github.com/${site.github}`}
             target="_blank"
             rel="noreferrer"
           >
-            GitHub Profile →
+            GitHub profile ↗
           </a>
         </div>
         <div className="streak-cards">
@@ -243,7 +243,7 @@ export function GithubActivity() {
             className="streak-card"
           >
             <img
-              src={`https://github-readme-streak-stats.herokuapp.com/?user=${site.github}&theme=dark&background=131315&border=222226&stroke=c6ff3d&ring=c6ff3d&fire=c6ff3d&currStreakNum=f4f1ea&sideNums=f4f1ea&currStreakLabel=c6ff3d&sideLabels=8d8a82&dates=8d8a82`}
+              src={`https://github-readme-streak-stats.herokuapp.com/?user=${site.github}&theme=dark&hide_border=true&background=16191D&stroke=2A2D31&ring=AEA8FE&fire=EBE1B0&currStreakNum=FDFDFD&sideNums=FDFDFD&currStreakLabel=AEA8FE&sideLabels=A5A6A8&dates=A5A6A8`}
               alt={`${site.firstName}'s GitHub Contribution Streak`}
               loading="lazy"
             />
@@ -255,7 +255,7 @@ export function GithubActivity() {
             className="streak-card"
           >
             <img
-              src={`https://github-readme-stats.vercel.app/api?username=${site.github}&show_icons=true&bg_color=131315&border_color=222226&title_color=c6ff3d&text_color=c8c5bd&icon_color=c6ff3d`}
+              src={`https://github-readme-stats.vercel.app/api?username=${site.github}&show_icons=true&hide_border=true&bg_color=16191D&title_color=AEA8FE&text_color=D8D9DA&icon_color=EBE1B0`}
               alt={`${site.firstName}'s GitHub Overall Stats`}
               loading="lazy"
             />

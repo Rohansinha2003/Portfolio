@@ -73,7 +73,7 @@ export function AskAssistant() {
         <span>grounded knowledge · LeetCode, Kaggle, GitHub</span>
       </div>
 
-      <div className="log" ref={box}>
+      <div className="log" ref={box} data-lenis-prevent>
         {log.map((m, i) => (
           <div key={i} className={`msg ${m.from}`}>
             <div style={{ whiteSpace: 'pre-line' }}>{m.text}</div>
